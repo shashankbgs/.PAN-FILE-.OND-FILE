@@ -1,0 +1,51 @@
+PVObject_=pvModule
+  Version=6.77
+  Flags=$0003
+
+  PVObject_Commercial=pvCommercial
+    Comment=www.upsinverter.com  (India)
+    Flags=$0041
+    Manufacturer=Fujiyama Power Systems Ltd.
+    Model=UTL590-144GT
+    DataSource=Manufacturer 2025
+    YearBeg=2025
+    Width=1.133
+    Height=2.277
+    Depth=0.035
+    Weight=32.000
+    NPieces=100
+    PriceDate=03/01/25 16:57
+    Currency=EUR
+  End of PVObject pvCommercial
+
+  Technol=mtSiTOPCon
+  NCelS=72
+  NCelP=72
+  NDiode=3
+  GRef=1000
+  TRef=25.0
+  PNom=590.0
+  PNomTolLow=0.00
+  PNomTolUp=3.00
+  Isc=14.240
+  Voc=51.520
+  Imp=13.330
+  Vmp=44.270
+  muISC=4.29
+  muVocSpec=-251.0
+  muPmpReq=-0.319
+  RShunt=950
+  Rp_0=9000
+  Rp_Exp=5.50
+  RSerie=0.47
+  Gamma=1.513
+  muGamma=0.0000
+  Absorb=0.90
+  ARev=3.200
+  BRev=11.064
+  RDiode=0.010
+  VRevDiode=-0.70
+  AirMassRef=1.500
+  CellArea=167.21
+  SandiaAMCorr=50.000
+End of PVObject pvModule

@@ -1,0 +1,73 @@
+﻿PVObject_=pvGInverter
+  Comment=UTL	UTL 80 F3 GT	
+  Version=7.2.3
+  ParObj1=2024
+  Flags=$0570
+
+  PVObject_Commercial=pvCommercial
+    Flags=$0041
+    Manufacturer=UTL
+    Model=UTL 80 F3 GT
+    YearBeg=2024
+    NPieces=100
+    PriceDate=29/05/24 14:24
+  End of PVObject pvCommercial
+  Transfo=Without
+
+  Converter=TConverter
+    PNomConv=80.000
+    PMaxOUT=88.000
+    VOutConv=400.0
+    VMppMin=200
+    VMPPMax=1000
+    VmppNom=600.0
+    Vmpp_PMax=253.8
+    VAbsMax=1100
+    PSeuil=500.0
+    EfficMax=98.50
+    EfficEuro=98.00
+    FResNorm=0.00
+    ModeOper=MPPT
+    CompPMax=Lim
+    CompVMax=Lim
+    MonoTri=Tri
+    ModeAffEnum=Efficf_PIn
+    UnitAffEnum=kW
+    PNomDC=120.000
+    PMaxDC=120.000
+    IDCMax=0.0
+    INomAC=128.0
+    IMaxAC=128.0
+    TPNom=50.0
+    TPMax=25.0
+    TPLim1=60.0
+    PInEffMax =48000.000
+    PThreshEff=236.2
+    HasdefaultPThresh=False
+
+    ProfilPIO=TCubicProfile
+      NPtsMax=11
+      NPtsEff=8
+      LastCompile=$008D
+      Mode=1
+      Point_1=500,0
+      Point_2=2400,2142
+      Point_3=4000,3726
+      Point_4=8000,7685
+      Point_5=16000,15604
+      Point_6=24000,23523
+      Point_7=48000,47280
+      Point_8=80000,78800
+      Point_9=0,0
+      Point_10=0,0
+      Point_11=0,0
+    End of TCubicProfile
+  End of TConverter
+  NbInputs=12
+  NbMPPT=8
+  NbMSInterne=2
+  MasterSlave=No_M_S
+  IsolSurvey =Yes
+  DC_Switch=Yes
+  MS_Thresh=0.8
+End of PVObject pvGInverter

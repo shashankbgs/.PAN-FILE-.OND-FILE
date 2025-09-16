@@ -1,0 +1,142 @@
+﻿PVObject_=pvGInverter
+  Comment=GOODWE	GW320K-UT	Manufacturer
+  Version=7.3.4
+  Flags=$003F1521
+
+  PVObject_Commercial=pvCommercial
+    Flags=$0041
+    Manufacturer=GOODWE
+    Model=GW320K-UT
+    DataSource=Manufacturer
+    Width=1.120
+    Height=0.810
+    Depth=0.368
+    Weight=126.000
+    NPieces=100
+    PriceDate=06/05/23 14:10
+  End of PVObject pvCommercial
+  Transfo=Without
+
+  Converter=TConverter
+    PNomConv=320.000
+    PMaxOUT=352.000
+    VOutConv=800.0
+    VMppMin=500
+    VMPPMax=1500
+    VmppNom=1160.0
+    VAbsMax=1500
+    PSeuil=1732.50
+    EfficMax=0.00
+    EfficEuro=0.00
+    FResNorm=3.00
+    ModeOper=MPPT
+    CompPMax=Lim
+    CompVMax=Lim
+    MonoTri=Tri
+    ModeAffEnum=Efficf_POut
+    UnitAffEnum=kW
+    PNomDC=320.000
+    PMaxDC=480.000
+    IDCMax=0.000
+    IMaxDC=480.000
+    INomAC=230.940
+    IMaxAC=254.034
+    TPNom=45.0
+    TPMax=40.0
+    TPLim1=50.0
+    TPLimAbs=60.0
+    PLim1=300.000
+    PLimAbs=233.000
+    PInEffMax =192000.000
+    PThreshEff=241.43
+    HasdefaultPThresh=False
+
+    ProfilPIO=TCubicProfile
+      NPtsMax=11
+      NPtsEff=8
+      LastCompile=$008D
+      Mode=1
+      Point_1=1733,0
+      Point_2=9600,9278
+      Point_3=16000,15621
+      Point_4=32000,31477
+      Point_5=64000,63175
+      Point_6=96000,94853
+      Point_7=192000,189773
+      Point_8=320000,316064
+      Point_9=0,0
+      Point_10=0,0
+      Point_11=0,0
+    End of TCubicProfile
+    VNomEff=850.0,1165.0,1300.0,
+    EfficMaxV=98.060,98.570,98.840,
+    EfficEuroV=97.960,98.470,98.740,
+
+    ProfilPIOV1=TCubicProfile
+      NPtsMax=11
+      NPtsEff=9
+      LastCompile=$8089
+      Mode=1
+      Point_1=1732.5,0.0
+      Point_2=16620.0,15998.4
+      Point_3=33040.0,31992.6
+      Point_4=65560.0,63993.1
+      Point_5=81620.0,79995.8
+      Point_6=97870.0,95990.9
+      Point_7=162990.0,159991.0
+      Point_8=244220.0,239995.0
+      Point_9=326400.0,320002.6
+      Point_10=0.0,0.0
+      Point_11=0.0,0.0
+    End of TCubicProfile
+
+    ProfilPIOV2=TCubicProfile
+      NPtsMax=11
+      NPtsEff=9
+      LastCompile=$8089
+      Mode=1
+      Point_1=1732.5,0.0
+      Point_2=16340.0,15993.6
+      Point_3=32460.0,31992.6
+      Point_4=64700.0,63994.8
+      Point_5=80840.0,79999.3
+      Point_6=96950.0,95990.2
+      Point_7=161500.0,159981.9
+      Point_8=242500.0,240026.5
+      Point_9=323700.0,320009.8
+      Point_10=0.0,0.0
+      Point_11=0.0,0.0
+    End of TCubicProfile
+
+    ProfilPIOV3=TCubicProfile
+      NPtsMax=11
+      NPtsEff=9
+      LastCompile=$8089
+      Mode=1
+      Point_1=1732.5,0.0
+      Point_2=16500.0,16021.5
+      Point_3=32600.0,32003.4
+      Point_4=64840.0,63997.1
+      Point_5=81100.0,80005.1
+      Point_6=97080.0,96002.4
+      Point_7=161650.0,160001.2
+      Point_8=242600.0,239955.7
+      Point_9=323890.0,320003.3
+      Point_10=0.0,0.0
+      Point_11=0.0,0.0
+    End of TCubicProfile
+  End of TConverter
+  NbInputs=30
+  NbMPPT=15
+  TanPhiMin=-0.750
+  TanPhiMax=0.750
+  NbMSInterne=2
+  MasterSlave=No_M_S
+  IsolSurvey =Yes
+  DC_Switch=Yes
+  AC_Switch=No
+  DiscAdjust=Yes
+  ENS_Protec=Yes
+  MS_Thresh=0.8
+  Night_Loss=5.00
+End of PVObject pvGInverter

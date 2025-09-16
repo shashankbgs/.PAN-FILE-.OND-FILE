@@ -1,0 +1,106 @@
+PVObject_=pvModule
+  Version=8.0
+  Flags=$00908743
+
+  PVObject_Commercial=pvCommercial
+    Comment=Mundra Solar PV LImited
+    Flags=$0041
+    Manufacturer=Mundra Solar PV LImited
+    Model=AB-G12R-132-605
+    DataSource=TUV Rheinland (India) Pvt. Ltd.
+    Width=1.133
+    Height=2.382
+    Depth=0.030
+    Weight=33.600
+    NPieces=100
+    PriceDate=03/01/25 14:21
+  End of PVObject pvCommercial
+
+  Technol=mtSiMono
+  NCelS=66
+  NCelP=2
+  NDiode=3
+  SubModuleLayout=slTwinHalfCells
+  FrontSurface=fsARCoating
+  GRef=1000
+  TRef=25.0
+  PNom=605.0
+  PNomTolLow=0.00
+  PNomTolUp=0.80
+  BifacialityFactor=0.781
+  Isc=15.830
+  Voc=48.70
+  Imp=14.940
+  Vmp=40.50
+  muISC=9.50
+  muVocSpec=-111.5
+  muPmpReq=-0.281
+  RShunt=300
+  Rp_0=1200
+  Rp_Exp=5.50
+  RSerie=0.184
+  Gamma=1.060
+  muGamma=-0.0004
+  VMaxIEC=1500
+  Absorb=0.90
+  ARev=3.200
+  BRev=16.360
+  RDiode=0.010
+  VRevDiode=-0.70
+  AirMassRef=1.500
+  CellWidth=0.182
+  CellHeight=0.105
+  LIDLoss=0.30
+  SandiaAMCorr=50.000
+  RelEffic800=0.28
+  RelEffic600=-0.07
+  RelEffic400=-1.03
+  RelEffic200=-3.98
+
+  PVObject_IAM=pvIAM
+    Flags=$00
+    IAMMode=UserProfile
+    IAMProfile=TCubicProfile
+      NPtsMax=9
+      NPtsEff=9
+      LastCompile=$B18D
+      Mode=3
+      Point_1=0.0,1.00000
+      Point_2=30.0,1.00000
+      Point_3=50.0,1.00000
+      Point_4=60.0,0.98000
+      Point_5=70.0,0.90000
+      Point_6=75.0,0.84000
+      Point_7=80.0,0.72000
+      Point_8=85.0,0.54000
+      Point_9=90.0,0.00000
+    End of TCubicProfile
+  End of PVObject pvIAM
+
+  OperPoints, list of=24 tOperPoint
+    Point_1=True,1100,75.0,0.25,43.36,18.150,16.510,34.62,571.58
+    Point_2=True,1100,50.0,-0.03,46.17,17.880,16.500,37.52,619.08
+    Point_3=True,1100,25.0,0.10,48.99,17.670,16.500,40.42,666.93
+    Point_4=True,1000,75.0,0.00,43.16,16.470,14.990,34.61,518.80
+    Point_5=True,1000,50.0,0.00,46.03,16.270,15.010,37.50,562.88
+    Point_6=True,1000,25.0,0.00,48.80,16.040,14.980,40.41,605.34
+    Point_7=True,1000,15.0,0.00,49.94,15.940,14.960,41.66,623.23
+    Point_8=True,800,75.0,0.34,42.80,13.170,12.040,34.56,416.10
+    Point_9=True,800,50.0,0.22,45.67,13.000,12.040,37.49,451.38
+    Point_10=True,800,46.5,,46.06,12.980,12.050,37.88,456.45
+    Point_11=True,800,25.0,0.31,48.48,12.820,12.040,40.37,486.05
+    Point_12=True,800,15.0,0.50,49.62,12.750,12.040,41.55,500.26
+    Point_13=True,600,75.0,-0.49,42.26,9.860,9.060,34.16,309.49
+    Point_14=True,600,50.0,-0.43,45.15,9.730,9.070,37.08,336.32
+    Point_15=True,600,25.0,-0.05,48.04,9.610,9.090,39.96,363.24
+    Point_16=True,600,15.0,0.12,49.16,9.550,9.040,41.35,373.80
+    Point_17=True,500,15.0,-0.38,48.84,7.960,7.580,40.89,309.95
+    Point_18=True,400,50.0,-1.59,44.40,6.500,6.070,36.51,221.62
+    Point_19=True,400,25.0,-1.00,47.31,6.420,6.060,39.58,239.85
+    Point_20=True,400,15.0,-0.70,48.45,6.380,6.040,40.92,247.16
+    Point_21=True,200,25.0,-3.95,45.89,3.180,3.030,38.40,116.35
+    Point_22=True,200,15.0,-3.64,47.04,3.170,3.020,39.71,119.92
+    Point_23=True,100,25.0,-6.69,44.32,1.590,1.510,37.43,56.52
+    Point_24=True,100,15.0,-5.75,45.55,1.580,1.510,38.84,58.65
+  End of List OperPoints
+End of PVObject pvModule
